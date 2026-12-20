@@ -1,0 +1,19 @@
+\t (00:00:01) allegro_free_viewer 24.1 S005 (4301626) [6/2/2025] Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Sun Jul 27 12:51:26 2025
+\t (00:00:01)         Host=SPR-BARAKC User=BarakCohen Pid=30468 CPUs=20
+\t (00:00:01) CmdLine= C:\Cadence\SPB_24.1\tools\bin\allegro_free_viewer.exe
+\t (00:00:01) 
+\t (00:00:01) Opening existing design...
+\d (00:00:01) Design opened: C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint/QFN_BMI085_BOS.dra
+\i (00:00:01) trapsize 9221
+\i (00:00:02) updateport PropPane
+\i (00:00:02) updateport VisibilityPane
+\i (00:00:02) ucpedit 
+\i (00:00:02) updateport VisibilityPane
+\i (00:00:05) QtSignal ADTableContainerWidget PinsTable selectionChanged
+\i (00:00:05) QtSignal ADTableContainerWidget PinsTable selectionChanged
+\i (00:00:05) QtSignal ADTableContainerWidget PinsTable selectionChanged
+\i (00:00:14) opencd 'C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/Development PCB/VIPER/Viper300/Viper300 V2/PCB00073 - Main Board V2/Rev2/Layout/Rev1/Viper300 main board_Rev02-5-2L/Viper300 main board_Rev02-5-2L.brd' 
+\t (00:00:14) Opening existing design...
+\i (00:00:14) trapsize 3625
+\t (00:00:14)     Journal end - Sun Jul 27 12:51:39 2025

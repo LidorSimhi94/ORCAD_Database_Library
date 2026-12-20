@@ -1,0 +1,19 @@
+\t (00:00:04) allegro 17.2 S064 Windows SPB 64-bit Edition
+\t (00:00:04)     Journal start - Sun Jun 21 13:25:21 2020
+\t (00:00:04)         Host=LAPTOP-ROEIS User=roei Pid=18112 CPUs=8
+\t (00:00:04) CmdLine= C:\Cadence\SPB_17.2\tools\bin\allegro.exe -s builder.scr.txt
+\t (00:00:04) 
+   (00:00:04) Loading axlcore.cxt 
+\t (00:00:06) Starting new design...
+\i (00:00:07) trapsize 29310
+\i (00:00:07) replay builder.scr.txt 
+\i (00:00:07) skill 'load "G:/My Drive/SpearUAV Shared Drive/R/builder.ile" ' 
+   (00:00:07) *Error* load: can't access file - "G:/My Drive/SpearUAV Shared Drive/R/builder.ile"
+   (00:00:07) ERROR
+\i (00:00:07) skill 'changeWorkingDir "G:/My Drive/SpearUAV Shared Drive/R" ' 
+   (00:00:07) nil
+\i (00:00:07) skill 'LB_createFootprint "G:/My Drive/SpearUAV Shared Drive/R/CONN_502386-0271_MOL.xml" ' 
+   (00:00:07) *Error* eval: undefined function - LB_createFootprint
+   (00:00:07) ERROR
+\i (00:00:08) exit 
+\t (00:00:11)     Journal end - Sun Jun 21 13:25:29 2020

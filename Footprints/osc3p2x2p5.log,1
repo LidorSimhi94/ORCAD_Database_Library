@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : OSC3P2X2P5.dra                                )
+(    Software Version : 24.1S006                                      )
+(    Date/Time        : Sun Jan  4 13:56:14 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint
+    Name      = osc3p2x2p5.psm
+    User      = BarakCohen
+    Machine   = SPR-BARAKC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

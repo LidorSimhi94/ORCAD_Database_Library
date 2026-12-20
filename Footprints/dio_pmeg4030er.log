@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : DIO_PMEG4030ER.dra                            )
+(    Software Version : 24.1S006                                      )
+(    Date/Time        : Sun Jan  4 15:32:41 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint
+    Name      = dio_pmeg4030er.psm
+    User      = BarakCohen
+    Machine   = SPR-BARAKC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

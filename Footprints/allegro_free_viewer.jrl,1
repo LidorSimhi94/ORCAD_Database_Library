@@ -1,0 +1,52 @@
+\t (23:05:55) allegro_free_viewer 24.1 S005 (4301626) [6/2/2025] Windows SPB 64-bit Edition
+\t (23:05:55)     Journal start - Wed Jul 23 11:05:55 2025
+\t (23:05:55)         Host=SPR-BARAKC User=BarakCohen Pid=49036 CPUs=20
+\t (23:05:55) CmdLine= C:\Cadence\SPB_24.1\tools\bin\allegro_free_viewer.exe
+\t (23:05:55) 
+\d (23:05:55) Design opened: C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint/SHT40BD1BR2.dra
+\i (23:05:55) updateport PropPane
+\i (23:05:55) updateport VisibilityPane
+\i (23:05:55) ucpedit 
+\i (23:05:55) updateport VisibilityPane
+\i (23:05:57) zoom in 1 
+\i (23:05:57) setwindow pcb
+\i (23:05:57) zoom in -7.1053 11.4736
+\i (23:05:57) trapsize 16016
+\i (23:05:57) zoom in 1 
+\i (23:05:57) setwindow pcb
+\i (23:05:57) zoom in -4.8630 7.9500
+\i (23:05:57) trapsize 8008
+\i (23:05:57) zoom in 1 
+\i (23:05:57) setwindow pcb
+\i (23:05:57) zoom in -4.2223 6.8289
+\i (23:05:57) trapsize 4004
+\i (23:05:58) zoom in 1 
+\i (23:05:58) setwindow pcb
+\i (23:05:58) zoom in -0.2182 -3.1813
+\i (23:05:58) trapsize 2002
+\i (23:05:58) zoom in 1 
+\i (23:05:58) setwindow pcb
+\i (23:05:58) zoom in -0.2182 -3.2213
+\i (23:05:58) trapsize 1001
+\i (23:05:58) zoom in 1 
+\i (23:05:58) setwindow pcb
+\i (23:05:58) zoom in -0.2182 -3.2213
+\i (23:05:58) trapsize 501
+\i (23:05:59) roam start
+\i (23:05:59) roam y -16
+\i (23:06:00) roam x -16
+\i (23:06:00) roam y -16
+\i (23:06:00) roam x -16
+\i (23:06:00) roam x -16
+\i (23:06:00) roam y -32
+\i (23:06:00) roam x -32
+\i (23:06:00) roam y -32
+\i (23:06:00) roam x -16
+\i (23:06:00) roam y -16
+\i (23:06:00) roam end
+\i (23:06:00) zoom out 1 
+\i (23:06:00) setwindow pcb
+\i (23:06:00) zoom out -1.2486 -0.9883
+\i (23:06:00) trapsize 1001
+\i (23:06:16) exit 
+\t (23:06:16)     Journal end - Wed Jul 23 11:06:16 2025

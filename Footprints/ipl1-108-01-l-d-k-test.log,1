@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : IPL1-108-01-L-D-K-Test.dra                    )
+(    Software Version : 25.1S030                                      )
+(    Date/Time        : Mon Jul 27 09:50:47 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints
+    Name      = ipl1-108-01-l-d-k-test.psm
+    User      = LidorSimhi
+    Machine   = LIDOR-LAPTOP
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

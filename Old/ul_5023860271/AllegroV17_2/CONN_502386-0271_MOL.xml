@@ -1,0 +1,173 @@
+<Footprint name="CONN_502386-0271_MOL" >
+  <Units type="mils" precision="3" />
+  <Extents minX="-2932.44091796875" minY="-2796.19689941406" width="4342.44091796875" height="4364.69689941406" />
+  <Padstack name="RX26Y69D0T" type="single" > 
+    <Layers>
+      <Layer name="TOP" >
+        <Pad shape="rectangle" width="26" height="69" /> 
+      </Layer>
+      <Layer name="PASTEMASK_TOP" >
+        <Pad shape="rectangle" width="26" height="69" /> 
+      </Layer>
+      <Layer name="SOLDERMASK_TOP" >
+        <Pad shape="rectangle" width="26" height="69" /> 
+      </Layer>
+    </Layers>
+  </Padstack>
+  <Padstack name="RX110Y43D0T" type="single" > 
+    <Layers>
+      <Layer name="TOP" >
+        <Pad shape="rectangle" width="110" height="43" /> 
+      </Layer>
+      <Layer name="SOLDERMASK_TOP" >
+        <Pad shape="rectangle" width="110" height="43" /> 
+      </Layer>
+      <Layer name="PASTEMASK_TOP" >
+        <Pad shape="rectangle" width="110" height="43" /> 
+      </Layer>
+    </Layers>
+  </Padstack>
+
+  <Padstack name="RX26Y69D0T" type="single" > 
+    <Layers>
+      <Layer name="TOP" >
+        <Pad shape="rectangle" width="26" height="69" /> 
+      </Layer>
+      <Layer name="PASTEMASK_TOP" >
+        <Pad shape="rectangle" width="26" height="69" /> 
+      </Layer>
+      <Layer name="SOLDERMASK_TOP" >
+        <Pad shape="rectangle" width="26" height="69" /> 
+      </Layer>
+    </Layers>
+  </Padstack>
+  <Padstack name="RX110Y43D0T" type="single" > 
+    <Layers>
+      <Layer name="TOP" >
+        <Pad shape="rectangle" width="110" height="43" /> 
+      </Layer>
+      <Layer name="SOLDERMASK_TOP" >
+        <Pad shape="rectangle" width="110" height="43" /> 
+      </Layer>
+      <Layer name="PASTEMASK_TOP" >
+        <Pad shape="rectangle" width="110" height="43" /> 
+      </Layer>
+    </Layers>
+  </Padstack>
+  <TextBlocks>
+    <TextBlock name="17" width="6.25" height="25" lineSpacing="25" characterSpacing="6.25" /> 
+  </TextBlocks>
+
+  <Pins>
+    <Pin number="1" padName="RX26Y69D0T" originX="24.6063" originY="-76.6969" rotation="0" isMechanical="no" textBlockName="17" />
+    <Pin number="2" padName="RX26Y69D0T" originX="-24.6063" originY="-76.6969" rotation="0" isMechanical="no" textBlockName="17" />
+    <Pin number="3" padName="RX110Y43D0T" originX="-97.4409" originY="49.2874" rotation="90" isMechanical="yes" textBlockName="17" />
+    <Pin number="4" padName="RX110Y43D0T" originX="97.4409" originY="49.2874" rotation="90" isMechanical="yes" textBlockName="17" />
+  </Pins>
+  <Vias>
+  </Vias>
+  <Layers>
+    <Layer name="PACKAGE GEOMETRY/PLACE_BOUND_TOP" packageHeight="219" packageHeightMin="0">
+      <Path lineWidth="0" type="shape" >
+        <Point x="-162.4409" y="108.5" />
+        <Point x="-162.4409" y="-121.1969" />
+        <Point x="162.4409" y="-121.1969" />
+        <Point x="162.4409" y="108.5" />
+        <Point x="-162.4409" y="108.5" />
+      </Path>
+    </Layer>
+    <Layer name="MANUFACTURING/NO_PROBE_TOP" packageHeight="219" >
+      <Path lineWidth="0" type="shape" >
+        <Point x="130" y="113.5" />
+        <Point x="130" y="-113.5" />
+        <Point x="-130" y="-113.5" />
+        <Point x="-130" y="113.5" />
+        <Point x="130" y="113.5" />
+      </Path>
+    </Layer>
+    <Layer name="REF DES/SILKSCREEN_TOP" packageHeight="219" >
+      <Label layer="REF DES/SILKSCREEN_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="Ref" justify="center" />
+    </Layer>
+    <Layer name="DEVICE TYPE/SILKSCREEN_TOP" packageHeight="219" >
+      <Label layer="DEVICE TYPE/SILKSCREEN_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="Dev" justify="center" />
+    </Layer>
+    <Layer name="USER PART NUMBER/SILKSCREEN_TOP" packageHeight="219" >
+      <Label layer="USER PART NUMBER/SILKSCREEN_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="PN" justify="center" />
+    </Layer>
+    <Layer name="DEVICE TYPE/ASSEMBLY_TOP" packageHeight="219" >
+      <Label layer="DEVICE TYPE/ASSEMBLY_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="DEV" justify="center" />
+    </Layer>
+    <Layer name="COMPONENT VALUE/SILKSCREEN_TOP" packageHeight="219" >
+      <Label layer="COMPONENT VALUE/SILKSCREEN_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="VAL" justify="center" />
+    </Layer>
+    <Layer name="TOLERANCE/SILKSCREEN_TOP" packageHeight="219" >
+      <Label layer="TOLERANCE/SILKSCREEN_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="TOL" justify="center" />
+    </Layer>
+    <Layer name="REF DES/ASSEMBLY_TOP" packageHeight="219" >
+      <Label layer="REF DES/ASSEMBLY_TOP" textBlock="3" angle="0" x="0" y="-101.697" text="Ref" justify="center" />
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_TOP" packageHeight="219" >
+      <Circle type="line"  lineWidth="20" originX="145" originY="-76.6969" radius="15" > 
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_BOTTOM" packageHeight="219" >
+      <Circle type="line"  lineWidth="20" originX="145" originY="-76.6969" radius="15" > 
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/ASSEMBLY_TOP" packageHeight="219" >
+      <Circle type="line"  lineWidth="20" originX="24.6063" originY="-151.6969" radius="15" > 
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_TOP" packageHeight="219" >
+      <Path lineWidth="6" type="line" >
+        <Point x="-120" y="-103.5" />
+        <Point x="-50.7063" y="-103.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_TOP" packageHeight="219" >
+      <Path lineWidth="6" type="line" >
+        <Point x="120" y="-103.5" />
+        <Point x="120" y="-18.7697" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_TOP" packageHeight="219" >
+      <Path lineWidth="6" type="line" >
+        <Point x="62.8409" y="103.5" />
+        <Point x="-62.8409" y="103.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_TOP" packageHeight="219" >
+      <Path lineWidth="6" type="line" >
+        <Point x="-120" y="-18.7697" />
+        <Point x="-120" y="-103.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/ASSEMBLY_TOP" packageHeight="219" >
+      <Path lineWidth="0" type="line" >
+        <Point x="-115" y="-98.5" />
+        <Point x="115" y="-98.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/ASSEMBLY_TOP" packageHeight="219" >
+      <Path lineWidth="0" type="line" >
+        <Point x="115" y="-98.5" />
+        <Point x="115" y="98.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/ASSEMBLY_TOP" packageHeight="219" >
+      <Path lineWidth="0" type="line" >
+        <Point x="115" y="98.5" />
+        <Point x="-115" y="98.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/ASSEMBLY_TOP" packageHeight="219" >
+      <Path lineWidth="0" type="line" >
+        <Point x="-115" y="98.5" />
+        <Point x="-115" y="-98.5" />
+      </Path>
+    </Layer>
+    <Layer name="PACKAGE GEOMETRY/SILKSCREEN_TOP" packageHeight="219" >
+      <Path lineWidth="6" type="line" >
+        <Point x="50.7063" y="-103.5" />
+        <Point x="120" y="-103.5" />
+      </Path>
+    </Layer>
+  </Layers>
+</Footprint>

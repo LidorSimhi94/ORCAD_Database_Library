@@ -1,0 +1,35 @@
+\t (00:00:01) allegro 25.1 S050 (4462275) [7/27/2026] Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Thu Nov 26 11:00:58 2026
+\t (00:00:01)         Host=LIDOR-LAPTOP User=LidorSimhi Pid=26376 CPUs=20
+\t (00:00:01) CmdLine= c:\cadence\spb_25.1\tools\bin\allegro.exe C:\Users\LidorSimhi\OneDrive - SpearUAV\Communication site - Electronics\OrCAD_Component Library_DB\Footprints\U-DFN2510-10.dra
+\t (00:00:01) 
+\t (00:00:01) Loading axlcore.cxt 
+\t (00:00:01) Opening existing design...
+\i (00:00:01) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "U-DFN2510-10"
+\d (00:00:01) Design opened: C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/U-DFN2510-10.dra
+\i (00:00:01) trapsize 602
+\i (00:00:01) trapsize 621
+\i (00:00:01) trapsize 602
+\i (00:00:01) trapsize 453
+\i (00:00:01) trapsize 453
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\t (00:00:03) [11:00:59.391139] Periodic Lic check successful
+[11:00:59.915432] Feature usage summary:
+
+\i (00:00:03) zoom in 0.2719 -0.0069
+\i (00:00:03) trapsize 226
+\i (00:00:03) zoom in 1 
+\i (00:00:03) setwindow pcb
+\i (00:00:03) zoom in 0.2719 -0.0069
+\i (00:00:03) trapsize 113
+\i (00:00:06) zoom out 1 
+\i (00:00:06) setwindow pcb
+\i (00:00:06) zoom out 0.3036 -0.1947
+\i (00:00:06) trapsize 226
+\i (00:00:10) exit 
+\t (00:00:11) Lic Summary:
+[11:01:07.418666] Cdslmd servers:
+[11:01:07.943008] Feature usage summary:
+
+\t (00:00:11)     Journal end - Thu Nov 26 11:01:07 2026

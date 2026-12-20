@@ -1,0 +1,4 @@
+skill load "G:/My Drive/SpearUAV Shared Drive/R/builder.ile" 
+skill changeWorkingDir "G:/My Drive/SpearUAV Shared Drive/R" 
+skill LB_createFootprint "G:/My Drive/SpearUAV Shared Drive/R/CONN_502386-0271_MOL.xml" 
+exit 

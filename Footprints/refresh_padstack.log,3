@@ -1,0 +1,94 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Refresh Padstack                                                 )
+(                                                                     )
+(    Drawing          : 74930000.dra                                  )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Mon Oct 26 20:44:32 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Mon Oct 26 20:44:32 2026				Page     1
+
+
+------ Pad Stack Refresh Options ------
+
+Input design  = 'C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/74~
+930000.dra'
+Output design = ''
+Reset symbol text and size locations   = 'NO'
+
+
+------ Library Paths ------
+PSMPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/pcb_lib/symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/allegrolib/symbols 
+           C:/Cadence/SPB_Data/cdssetup/OrCAD_Capture/25.1.0/downloaded_parts/allegropcb 
+           C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints 
+
+PADPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/padstacks 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/pcb_lib/symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/allegrolib/symbols 
+           C:/Cadence/SPB_Data/cdssetup/OrCAD_Capture/25.1.0/downloaded_parts/allegropcb 
+           C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints 
+           C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/Pads 
+
+
+------ Pad Stack Refresh Messages ------
+
+'PAD_SMD-W1_32XH0_5'  pad stack refresh starting.
+
+     'PAD_SMD-W1_32XH0_5'  pad stack refreshed successfully.
+     
+'PAD_SMD-W0_5XH0_5'  pad stack refresh starting.
+
+     'PAD_SMD-W0_5XH0_5'  pad stack refreshed successfully.
+     
+'PAD_SMD-W1_32XH0_41'  pad stack refresh starting.
+
+     'PAD_SMD-W1_32XH0_41'  pad stack refreshed successfully.
+     
+'55S36'  pad stack refresh starting.
+
+     '55S36'  pad stack refreshed successfully.
+     
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_2R71X1R21', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_6R74X4R1', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'C1R4H0R89', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'C2R2H1R57', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'MEC_3R2', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_SQ0R6', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_1R1X1R6', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_1R5X0R9', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'C1R5H1', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_1R15X2R2', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'C1H0R5', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_1R6X1R2', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'SMD_0R6X0R8', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'ASMD_RECT0D6X0D55', in directory search path.
+
+WARNING(SPMHNI-253): Unable to find pad stack, 'ASMD_RECT0D6X0D9', in directory search path.
+
+WARNING(SPMHNI-286): Completed refreshing all pad stacks successfully. Warnings detected.

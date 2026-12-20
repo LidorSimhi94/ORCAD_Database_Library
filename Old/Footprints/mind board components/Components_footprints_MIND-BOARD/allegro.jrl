@@ -1,0 +1,46 @@
+\t (00:00:01) allegro 25.1 S050 (4462275) [7/27/2026] Windows SPB 64-bit Edition
+\t (00:00:01)     Journal start - Tue Sep 22 19:51:58 2026
+\t (00:00:01)         Host=LIDOR-LAPTOP User=LidorSimhi Pid=6972 CPUs=20
+\t (00:00:01) CmdLine= c:\cadence\spb_25.1\tools\bin\allegro.exe C:\Users\LidorSimhi\OneDrive - SpearUAV\Communication site - Electronics\OrCAD_Component Library_DB\Old\Footprints\mind board components\Components_footprints_MIND-BOARD\TH1MM.dra
+\t (00:00:01) 
+\t (00:00:01) Loading axlcore.cxt 
+\t (00:00:01) Opening existing design...
+\i (00:00:01) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged TH1MM
+\d (00:00:01) Design opened: C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Old/Footprints/mind board components/Components_footprints_MIND-BOARD/TH1MM.dra
+\i (00:00:01) trapsize 140
+\i (00:00:01) trapsize 144
+\i (00:00:02) trapsize 140
+\i (00:00:02) trapsize 105
+\i (00:00:02) trapsize 105
+\i (00:00:02) generaledit 
+\t (00:00:02) [19:51:59.224216] Periodic Lic check successful
+[19:51:59.224217] Feature usage summary:
+
+\i (00:00:15) pick grid 7.92 -13.95
+\t (00:00:15) last pick:  7.88 -13.79
+\i (00:00:16) show element 
+\i (00:00:16) generaledit 
+\i (00:00:29) 3dx 
+\i (00:00:33) QtSignal Visibility3DCompWidget Visibility3DCompWidget refresh
+\i (00:00:33) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:00:33) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:00:33) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:00:33) updateport SearchPane
+\i (00:00:33) updateport PropPane
+\i (00:00:33) updateport VisibilityPane
+\i (00:00:33) updateport SearchPane
+\i (00:00:33) generaledit 
+\i (00:00:47) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:00:48) QtSignal Allegro3DWindow Allegro3DWindow close
+\i (00:00:48) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:08:17) exit 
+\t (00:08:17) [20:00:14.008011] Periodic Lic check successful
+[20:00:14.532296] Feature usage summary:
+
+\e (00:08:17) Do you want to save the changes you made to TH1MM.dra?
+\i (00:08:18) fillin no 
+\t (00:08:18) Lic Summary:
+[20:00:15.248856] Cdslmd servers:
+[20:00:15.773186] Feature usage summary:
+
+\t (00:08:18)     Journal end - Tue Sep 22 20:00:15 2026

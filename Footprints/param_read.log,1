@@ -1,0 +1,29 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Parameter File READ                                              )
+(                                                                     )
+(    Drawing          : SOT-23-6.dra                                  )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Mon Oct 26 15:16:18 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+	Paramfile Name : C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/Allegro_Colors.prm
+	Layout Name   : SOT-23-6.dra
+
+Reading...parameter_header:
+Reading...db_common_type:
+Reading...grid_parms_type:
+Reading...UnusedPadsSuppressionSettings:
+Reading...color_table_table:
+Reading...ColorParmType:
+Reading...profileCustomColors:
+Reading...text_styles:
+Reading...text_size_table:
+Reading...ministat_parm_type:
+Reading...ats_parm_type:
+
+
+..... Total number of errors: 0.
+..... Total number of warnings: 0.

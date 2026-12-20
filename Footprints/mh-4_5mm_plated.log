@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : MH-4_5MM_Plated.dra                           )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Wed Sep 30 08:27:34 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints
+    Name      = mh-4_5mm_plated.psm
+    User      = LidorSimhi
+    Machine   = LIDOR-LAPTOP
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

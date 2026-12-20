@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : ESP32-C3-WROOM-02.dra                         )
+(    Software Version : 25.1S030                                      )
+(    Date/Time        : Tue Jul 28 00:34:14 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints
+    Name      = esp32-c3-wroom-02.psm
+    User      = LidorSimhi
+    Machine   = LIDOR-LAPTOP
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

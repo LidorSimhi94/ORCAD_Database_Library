@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : IND_7_3X6_6mm.dra                             )
+(    Software Version : 24.1S006                                      )
+(    Date/Time        : Sun Jan  4 15:35:00 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint
+    Name      = ind_7_3x6_6mm.psm
+    User      = BarakCohen
+    Machine   = SPR-BARAKC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

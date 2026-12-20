@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : XTAL-4P-2_0x1_6.dra                           )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Thu Oct 22 20:50:32 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints
+    Name      = xtal-4p-2_0x1_6.psm
+    User      = LidorSimhi
+    Machine   = LIDOR-LAPTOP
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

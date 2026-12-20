@@ -1,0 +1,60 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    Refresh Padstack                                                 )
+(                                                                     )
+(    Drawing          : 2171790001.dra                                )
+(    Software Version : 25.1S050                                      )
+(    Date/Time        : Sat Aug 22 20:30:42 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Sat Aug 22 20:30:42 2026				Page     1
+
+
+------ Pad Stack Refresh Options ------
+
+Input design  = 'C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/21~
+71790001.dra'
+Output design = ''
+Reset symbol text and size locations   = 'NO'
+
+
+------ Library Paths ------
+PSMPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/pcb_lib/symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/allegrolib/symbols 
+           C:/Cadence/SPB_Data/cdssetup/OrCAD_Capture/25.1.0/downloaded_parts/allegropcb 
+           C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints 
+
+PADPATH =  . 
+           symbols 
+           .. 
+           ../symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/local/pcb/padstacks 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/pcb_lib/symbols 
+           C:/Cadence/SPB_25.1/share/orApps/OrCaptureApp/../../../share/pcb/allegrolib/symbols 
+           C:/Cadence/SPB_Data/cdssetup/OrCAD_Capture/25.1.0/downloaded_parts/allegropcb 
+           C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints 
+           C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/Pads 
+
+
+------ Pad Stack Refresh Messages ------
+
+'PAD_TH-DW0_6XDH1_80-PW1_0XPH2_20'  pad stack refresh starting.
+
+     'PAD_TH-DW0_6XDH1_80-PW1_0XPH2_20'  pad stack refreshed successfully.
+     
+'PAD_SMD-W0_6XH1_15'  pad stack refresh starting.
+
+     'PAD_SMD-W0_6XH1_15'  pad stack refreshed successfully.
+     
+'PAD_SMD-W0_3XH1_15'  pad stack refresh starting.
+
+     'PAD_SMD-W0_3XH1_15'  pad stack refreshed successfully.
+     
+Completed refreshing all pad stacks successfully.

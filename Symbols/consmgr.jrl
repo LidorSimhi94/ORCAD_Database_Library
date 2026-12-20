@@ -1,0 +1,7 @@
+\t (00:02:43) cds_root Unknown Unknown (unrelease) [unrelease] Windows SPB 64-bit Edition
+\t (00:02:43)     Journal start - Tue Mar 18 11:27:02 2025
+\t (00:02:43)         Host=BARAKCOHEN User=BarakCohen Pid=8272 CPUs=12
+\t (00:02:43) CmdLine= cds_root.exe 
+\t (00:02:43) 
+\t (00:02:43) skill setRedsGlobalTypes()
+\t (00:02:44) skill acns_setGlobalTypes()

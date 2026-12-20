@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : SO16_10P35X7P5X2P5.dra                        )
+(    Software Version : 24.1S006                                      )
+(    Date/Time        : Sun Jan  4 14:08:02 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint
+    Name      = so16_10p35x7p5x2p5.psm
+    User      = BarakCohen
+    Machine   = SPR-BARAKC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+

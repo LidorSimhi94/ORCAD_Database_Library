@@ -1,0 +1,39 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\2020-06-21_10-06-16.olb"
+      (Type "Schematic Library"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify)
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420"))
+  (Folder "Layout")
+  (Folder "Outputs")
+  (Folder "Referenced Projects")
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources"
+         "G:\My Drive\SpearUAV Shared Drive\R&D\Electronics\Component Library\ul_5023860271\AllegroV17_2\OrcadCaptureXML\DSN\2020-06-21_10-06-16.olb")
+      (Path "PSpice Resources")
+      (Select "Design Resources"
+         "G:\My Drive\SpearUAV Shared Drive\R&D\Electronics\Component Library\ul_5023860271\AllegroV17_2\OrcadCaptureXML\DSN\2020-06-21_10-06-16.olb"
+         "502386-0271"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 200 0 740"))
+      (Tab 0)))
+  (Folder "PSpice Resources"
+    (Folder "Simulation Profiles")
+    (Folder "Model Libraries"
+      (Sort User))
+    (Folder "Stimulus Files"
+      (Sort User))
+    (Folder "Include Files"
+      (Sort User)))
+  (Folder "Logs")
+  (ISPCBBASICLICENSE "true"))

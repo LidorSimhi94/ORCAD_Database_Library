@@ -1,0 +1,62 @@
+\t (00:00:02) allegro 25.1 S050 (4462275) [7/27/2026] Windows SPB 64-bit Edition
+\t (00:00:02)     Journal start - Thu Nov 26 08:27:48 2026
+\t (00:00:02)         Host=LIDOR-LAPTOP User=LidorSimhi Pid=7268 CPUs=20
+\t (00:00:02) CmdLine= c:\cadence\spb_25.1\tools\bin\allegro.exe C:\Users\LidorSimhi\OneDrive - SpearUAV\Communication site - Electronics\OrCAD_Component Library_DB\Footprints\JST_BM04B_GHS_TBT.dra
+\t (00:00:02) 
+\t (00:00:02) Loading axlcore.cxt 
+\t (00:00:05) Opening existing design...
+\i (00:00:05) QtSignal SPBFoldDockArea FoldAreaTabWidget currentChanged "JST_BM04B_GHS_TBT"
+\d (00:00:05) Design opened: C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/JST_BM04B_GHS_TBT.dra
+\t (00:00:05) Grids are drawn 0.1016, 0.1016 apart for enhanced viewing.
+\i (00:00:05) trapsize 904
+\i (00:00:05) trapsize 932
+\i (00:00:05) trapsize 904
+\i (00:00:05) trapsize 680
+\t (00:00:05) Grids are drawn 0.1016, 0.1016 apart for enhanced viewing.
+\i (00:00:05) trapsize 810
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\t (00:00:09) [08:27:55.106464] Periodic Lic check successful
+[08:27:55.630755] Feature usage summary:
+
+\i (00:00:09) zoom in -1.0776 -0.0258
+\t (00:00:09) Grids are drawn 0.0508, 0.0508 apart for enhanced viewing.
+\i (00:00:09) trapsize 405
+\i (00:00:09) zoom in 1 
+\i (00:00:09) setwindow pcb
+\i (00:00:09) zoom in -1.0695 -0.0258
+\i (00:00:09) trapsize 203
+\i (00:00:11) zoom out 1 
+\i (00:00:11) setwindow pcb
+\i (00:00:11) zoom out 0.0242 -0.0136
+\i (00:00:11) trapsize 405
+\i (00:00:11) zoom out 1 
+\i (00:00:11) setwindow pcb
+\i (00:00:11) zoom out 0.0242 -0.0136
+\t (00:00:11) Grids are drawn 0.1016, 0.1016 apart for enhanced viewing.
+\i (00:00:11) trapsize 810
+\i (00:01:01) 3dx 
+\i (00:01:05) QtSignal Visibility3DCompWidget Visibility3DCompWidget refresh
+\i (00:01:05) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:01:05) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:01:05) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:01:05) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:01:05) updateport VisibilityPane
+\i (00:01:06) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:01:18) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:03:43) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:03:44) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:05:52) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:05:52) QtSignal Allegro3DWindow Allegro3DWindow close
+\i (00:05:52) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:05:52) QtSignal Allegro3DWindow Allegro3DWindow activate
+\i (00:05:52) QtSignal Allegro3DWindow Allegro3DWindow deactivate
+\i (00:05:54) exit 
+\t (00:05:54) [08:33:40.335203] Periodic Lic check successful
+[08:33:40.859489] Feature usage summary:
+
+\t (00:05:54) Lic Summary:
+[08:33:41.134449] Cdslmd servers:
+[08:33:41.134475] Feature usage summary:
+
+\t (00:05:54)     Journal end - Thu Nov 26 08:33:41 2026

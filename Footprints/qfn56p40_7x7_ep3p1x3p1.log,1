@@ -1,0 +1,23 @@
+(---------------------------------------------------------------------)
+(                                                                     )
+(    CREATE SYMBOL                                                    )
+(                                                                     )
+(    Drawing          : QFN56P40_7X7_EP3P1X3P1.dra                    )
+(    Software Version : 24.1S006                                      )
+(    Date/Time        : Sun Jan  4 13:59:35 2026                      )
+(                                                                     )
+(---------------------------------------------------------------------)
+
+
+Create Symbol of type: PACKAGE
+    Directory = C:/Users/BarakCohen/OneDrive - SpearUAV/Communication site - SpearUAV Shared Drive/R&D/Electronics/OrCAD_Component Library_DB/Footprint
+    Name      = qfn56p40_7x7_ep3p1x3p1.psm
+    User      = BarakCohen
+    Machine   = SPR-BARAKC
+
+
+Create symbol started.
+ 
+
+Create symbol completed.
+
