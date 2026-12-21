@@ -26,13 +26,12 @@
   (GlobalState
     (FileView
       (Path "Design Resources")
-      (Path "Design Resources" ".\ics.olb")
       (Select "Design Resources" ".\ics.olb"))
     (HierarchyView)
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 366 0 622"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 313 0 741"))
       (Tab 0)))
   (MPSSessionName "LidorSimhi")
   (ISPCBBASICLICENSE "false"))
