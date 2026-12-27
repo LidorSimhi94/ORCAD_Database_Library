@@ -9,7 +9,7 @@
     (BuildFileAddedOrDeleted "x")
     (CompileFileAddedOrDeleted "x")
     (DOCKED "TRUE")
-    (DOCKING_POSITION "59420")
+    (DOCKING_POSITION "59419")
     (NoModify))
   (Folder "Layout")
   (Folder "Outputs")
@@ -32,6 +32,6 @@
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 394 0 695"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 280 0 642"))
       (Tab 0)))
   (MPSSessionName "LidorSimhi"))

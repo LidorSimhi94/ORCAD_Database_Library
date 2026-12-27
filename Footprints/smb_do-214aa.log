@@ -4,13 +4,13 @@
 (                                                                     )
 (    Drawing          : SMB_DO-214AA.dra                              )
 (    Software Version : 25.1S050                                      )
-(    Date/Time        : Thu Sep 24 17:27:13 2026                      )
+(    Date/Time        : Thu Dec 24 20:08:37 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
 Create Symbol of type: PACKAGE
-    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints
+    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component_Library_DB/Footprints
     Name      = smb_do-214aa.psm
     User      = LidorSimhi
     Machine   = LIDOR-LAPTOP

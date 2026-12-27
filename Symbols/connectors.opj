@@ -32,7 +32,7 @@
     (Doc
       (Type "COrCapturePMDoc")
       (Frame
-        (Placement "44 0 1 -1 -1 -1 -1 0 366 0 622"))
+        (Placement "44 0 1 -1 -1 -1 -1 0 516 0 642"))
       (Tab 0)))
   (MPSSessionName "LidorSimhi")
   (ISPCBBASICLICENSE "false"))

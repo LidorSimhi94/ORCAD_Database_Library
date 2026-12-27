@@ -4,13 +4,13 @@
 (                                                                     )
 (    Drawing          : SOT-23-6.dra                                  )
 (    Software Version : 25.1S050                                      )
-(    Date/Time        : Mon Oct 26 15:37:38 2026                      )
+(    Date/Time        : Thu Dec 24 19:58:23 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
 Create Symbol of type: PACKAGE
-    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints
+    Directory = C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component_Library_DB/Footprints
     Name      = sot-23-6.psm
     User      = LidorSimhi
     Machine   = LIDOR-LAPTOP

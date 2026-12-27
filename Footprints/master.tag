@@ -1,1 +1,1 @@
-sot23-5.dra
+SOIC-14_N.dra

@@ -2,15 +2,15 @@
 (                                                                     )
 (    Parameter File READ                                              )
 (                                                                     )
-(    Drawing          : SOD-923.dra                                   )
+(    Drawing          : SOD-123.dra                                   )
 (    Software Version : 25.1S050                                      )
-(    Date/Time        : Wed Oct 28 16:50:26 2026                      )
+(    Date/Time        : Thu Dec 24 12:54:14 2026                      )
 (                                                                     )
 (---------------------------------------------------------------------)
 
 
-	Paramfile Name : C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component Library_DB/Footprints/Allegro_Colors.prm
-	Layout Name   : SOD-923.dra
+	Paramfile Name : C:/Users/LidorSimhi/OneDrive - SpearUAV/Communication site - Electronics/OrCAD_Component_Library_DB/Views/Allegro_Colors-new.prm
+	Layout Name   : SOD-123.dra
 
 Reading...parameter_header:
 Reading...db_common_type:
@@ -18,11 +18,11 @@ Reading...grid_parms_type:
 Reading...UnusedPadsSuppressionSettings:
 Reading...color_table_table:
 Reading...ColorParmType:
-Reading...profileCustomColors:
 Reading...text_styles:
 Reading...text_size_table:
-Reading...ministat_parm_type:
 Reading...ats_parm_type:
+Reading...ministat_parm_type:
+Reading...ifp_parm_type:
 
 
 ..... Total number of errors: 0.
